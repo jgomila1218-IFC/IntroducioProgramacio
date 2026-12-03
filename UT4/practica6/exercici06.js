@@ -1,5 +1,6 @@
 const prompt = require('prompt-sync')();
-//Les dues maneres que se m'han ocos de fer l'escript
+//Les dues maneres que se m'han ocos de fer l'escript i perque 
+// despreshe vist que no podiem emplear brake
 //16 i 100 estan inclosos?? Com no s'especifica asusmesc que no.
 
 //let i = 0;
