@@ -12,8 +12,8 @@ do {
     i = Number(prompt("Selecciona una opció: "));
     console.log()
     console.log()
-    
-    switch(i) { 
+
+    switch (i) {
         case 1:
             console.log("Has seleccionat ordinadors");
             prompt("Pitja [ENTER] per continuar: ")
@@ -32,6 +32,6 @@ do {
         default:
             console.log("Opció no valida");
             prompt("Pitja [ENTER] per continuar: ")
-    }    
+    }
 } while (i != 0)
-    console.log(`Gracies per visitar ${NOMEMPRESA}!`);
+console.log(`Gracies per visitar ${NOMEMPRESA}!`);

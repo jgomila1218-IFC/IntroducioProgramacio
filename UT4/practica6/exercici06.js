@@ -20,6 +20,6 @@ do {
     i = Number(prompt("Introdueix la teva edat: "));
     if (i < 16 || i > 100) {
         console.log("Edat incorrecta. Torna-ho a provar.");
-    } 
+    }
 } while (i < 16 || i > 100)
-    console.log("Edat registrada correctament")
+console.log("Edat registrada correctament")
