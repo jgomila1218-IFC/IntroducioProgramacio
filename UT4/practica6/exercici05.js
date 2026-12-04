@@ -8,17 +8,17 @@ while (i != -1) {
     if (num === -1) {
         i = -1;
     } else if (num == '' ) { 
-        console.log("No s'ha introduit cap nota");
         i = -1
     } else {
         numNotes ++
         totalNotes += num    
     }
 }
-if (num == '') {
-    console.log();
-} else {
+
+if (numNotes != 0 ) {
     console.log(`totalNotes Total: ${totalNotes}`)
     console.log(`Nombre de notes: ${numNotes}`)
     console.log(`Mitjana: ${totalNotes / numNotes}`)
+} else {
+    console.log("No s'ha introduit cap nota");
 }
