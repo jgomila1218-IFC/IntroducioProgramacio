@@ -1,10 +1,19 @@
-for (let i = 0; i <3; i++) {
-    console.log("i");
-}
+//for (let i = 0; i <3; i++) {
+//    console.log("i");
+//}
 
-for (let i = 0; i < 3; i++) {
 
-    for (let j = 0; j <3; j++) {
-        console.log(`Coordenades (j ${j}, i ${i}) `)
-    }
-}
+//for (let i = 0; i < 3; i++) {
+//
+//    for (let j = 0; j <3; j++) {
+//        console.log(`Coordenades (j ${j}, i ${i}) `)
+//    }
+//}
+
+//let vegades = 5
+//let barra = ''
+//for (let b = 1; b <= vegades; b++) {
+//    barra = (barra + "#")
+//}
+//console.log(`${barra}`);
+//console.log(typeof(barra))
