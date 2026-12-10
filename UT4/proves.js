@@ -19,11 +19,13 @@
 //console.log(typeof(barra))
 
 
-let equips = 7
-for (let primer = 1; primer <= equips; primer += 5) {
-    let fila = "";
-    for (let e = primer; e < primer + 5 && e <= equips; e++) {
-        fila += 1;
-    }
-    console.log(fila);
-}
+//let equips = 7
+//for (let primer = 1; primer <= equips; primer += 5) {
+//    let fila = "";
+//    for (let e = primer; e < primer + 5 && e <= equips; e++) {
+//        fila += 1;
+//    }
+//    console.log(fila);
+//}
+
+co
